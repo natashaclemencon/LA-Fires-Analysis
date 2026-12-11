@@ -1,13 +1,13 @@
-# eds220-hwk4
+# Eaton and Palisades Fires False Color Imagery
 Eaton and Palisades Fires False Color Imagery
 
 # About
 The purpose of this repo is to visualize fire scars from the Eaton and Palisades fires. Some brief data cleaning is followed by both true and false color imageries of the data. 
 
 # Repo Structure
-eds220hwk4
-├── hwk4-task2-false-color-Clemencon.ipynb
+LA-Fires-Analysis
 ├── data
+├── Firefalsecolorimagery.ipynb
 └── README.md
 The analysis for this project is done in hwk4-task2-false-color-Clemencon.ipynb.
 
